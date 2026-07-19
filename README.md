@@ -12,11 +12,17 @@ This project presents the design and analysis of a four-stage MOSFET amplifier o
 
 ## Circuit Schematic
 
+The four-stage MOSFET amplifier schematic was designed and documented using KiCad.
+
 ![Four-Stage MOSFET Amplifier Schematic](Schematic.png)
 
 ## Project Report
 
 [View the complete design and analysis report](Design%20and%20Analysis%20of%20a%20MOSFET.pdf)
+
+## Tools and Technologies
+
+- KiCad for schematic design and circuit documentation
 
 ## Skills Demonstrated
 
